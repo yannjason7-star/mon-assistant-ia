@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Garde le reste de ton code en dessous (Orbitron, plasma-orb, etc.) */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
+body {
+  background-color: #050B14;
+  margin: 0;
+  overflow: hidden;
+}
+
+.plasma-orb {
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(0, 240, 255, 0.8), rgba(0, 100, 255, 0.4), transparent 70%);
+  box-shadow: 
+    0 0 50px rgba(0, 240, 255, 0.6),
+    inset 0 0 50px rgba(0, 255, 255, 0.5),
+    0 0 100px rgba(0, 100, 255, 0.4);
+  filter: blur(2px);
+}
